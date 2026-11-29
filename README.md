@@ -2,5 +2,4 @@
 AI Driven E-Commerce Platform.
 
 
-jdjs skise bsisheve 
-kskdj
+jdjs skise bsishe
