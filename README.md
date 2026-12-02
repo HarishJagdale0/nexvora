@@ -2,5 +2,4 @@
 AI Driven E-Commerce Platform.
 
 
-mssjsb jsjs sb skisksn snsjdnbssmndns
-snjsjsjs
+mssjsb jsjs sb skisksn snsjdnbssmndn
