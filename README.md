@@ -2,4 +2,4 @@
 AI Driven E-Commerce Platform.
 
 
-dyii fffyui ffiiib vcsdd
+dyii fffyui 
