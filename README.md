@@ -3,5 +3,4 @@ AI Driven E-Commerce Platform.
 
 
 
-siding djejebeiejvdhdjdid dkdidb e
-sjdjdjdj
+siding djejebeiejvdhdjdid dkdid
