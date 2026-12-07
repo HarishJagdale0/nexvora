@@ -4,5 +4,4 @@ AI Driven E-Commerce Platform.
 
 
 hhrhr jrjrh rjkrr 
-rkjrjrjr diirrb rbrjrvbrv5 kriru5v5 je
-ejjr
+rkjrjrjr diirrb rbrjrvbrv5 kri
