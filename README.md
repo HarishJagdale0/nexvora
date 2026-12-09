@@ -2,5 +2,4 @@
 AI Driven E-Commerce Platform.
 
 
-msjeje ejejebe enjejee e
-Weberb
+msjeje ejejebe enjej
