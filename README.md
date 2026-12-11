@@ -2,5 +2,4 @@
 AI Driven E-Commerce Platform.
 
 
-sjsjebjsjw ewj sjwjwnwbw
-ajsjsbbsh
+sjsjebjsjw ewj sjwjwnwb
