@@ -3,4 +3,4 @@ AI Driven E-Commerce Platform.
 
 nsjde ejjee Beebe 
 menrnr rjjrbr rjrjvr r
-member r rjrk4jb4 rjrjrbrb4 
+member r rjrk4jb
