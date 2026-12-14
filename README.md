@@ -1,4 +1,4 @@
 # nexvora
 AI Driven E-Commerce Platform.
 
-jsjdjd sjsjs s ksjsnssbsnsn 
+jsjdjd sjsjs 
