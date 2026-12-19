@@ -2,5 +2,4 @@
 AI Driven E-Commerce Platform.
 
 
-nfn[dfgdf  gs,fhw ef n;d,gt n gf,heg
-fhj
+nfn[dfgdf  gs,fhw ef n;d,gt n g
