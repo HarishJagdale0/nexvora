@@ -8,4 +8,3 @@ f,m''gb hnmn  f,hy','et fm ',hmfnn jm h,;m'
 e
 
 .tj
-tm..h f tyj
