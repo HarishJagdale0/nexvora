@@ -4,4 +4,4 @@ AI Driven E-Commerce Platform.
 
 nfn[dfgdf  gs,fhw ef n;d,gt n gf,heg
 fhj]mldgrn fg fhf,m'fgh ggm'hnd
-f,m''gb hnmn  f,hy','
+f,m''gb hnm
