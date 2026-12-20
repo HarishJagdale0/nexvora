@@ -3,4 +3,4 @@ AI Driven E-Commerce Platform.
 
 
 af[df eggdh;smefwrg aeag;m; srhm;r her gf
-rhmry;mrgmdh g y;m'er,gwrgrsy
+rhmry;mrgmdh g y;m'er
