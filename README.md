@@ -2,6 +2,6 @@
 AI Driven E-Commerce Platform.
 
 
-hdhd sjjs snjebe jsjrvrvshhe bhehe
+hdhd sjjs snjebe jsjrbhehe
 jsjeje jsjeje jsjeje nsjddb
 nsheb snej snje
