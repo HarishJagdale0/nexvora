@@ -2,4 +2,4 @@
 AI Driven E-Commerce Platform.
 
 
-kdkd dnsks  skjs
+kdkd dns
