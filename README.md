@@ -2,4 +2,4 @@
 AI Driven E-Commerce Platform.
 
 
-dkkrnr skeke ks end  eb
+dkkrnr skek
