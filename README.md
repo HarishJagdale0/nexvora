@@ -1,5 +1,5 @@
 # nexvora
 AI Driven E-Commerce Platform.
 
-jsjs snsjs snms DVD
+jsjs snsjs
 sndnd  dj
