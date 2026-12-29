@@ -2,4 +2,4 @@
 AI Driven E-Commerce Platform.
 
 jsjs snsjs snms DVD
-sndnd  djsjs snsjs 
+sndnd  dj
