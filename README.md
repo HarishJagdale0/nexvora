@@ -3,4 +3,4 @@ AI Driven E-Commerce Platform.
 
 
 vuij giu hufx hfxx hfxx juddbj
-vghi gi DJ DJ uuv vgtuu
+vghi gi DJ DJ 
