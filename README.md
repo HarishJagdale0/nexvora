@@ -2,4 +2,4 @@
 AI Driven E-Commerce Platform.
 
 
-vuij giu hufx 
+vuij g
